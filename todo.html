@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Todo Manager | TechNova Solution</title>
+
+<meta name="description"
+content="Professional Todo Manager built using HTML, CSS and JavaScript">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/header.css">
+
+<link rel="stylesheet" href="css/todo.css">
+
+<link rel="stylesheet" href="css/footer.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-cloud-sun"></i>
+
+<span>TechNova Solution</span>
+
+</div>
+
+<ul class="nav-links">
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li>
+
+<a href="about.html">
+
+About
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="services.html">
+
+Services
+
+</a>
+
+</li>
+
+<a href="weather.html">
+
+Weather
+
+</a>
+
+</li>
+
+<li>
+
+<a href="todo.html" class="active">
+
+Todo
+
+</a>
+
+</li>
+
+<li>
+
+<a href="contact.html">
+
+Contact
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="themeToggle">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="todo-container">
+
+<div class="todo-header">
+
+<h1>
+
+Task Manager
+
+</h1>
+
+<p>
+
+Plan your day, organize work and improve productivity.
+
+</p>
+
+</div>
+<div class="todo-box">
+
+<div class="input-group">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter your task...">
+
+<button id="addTask">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Task
+
+</button>
+
+</div>
+
+<div class="search-filter">
+
+<input
+type="text"
+id="searchTask"
+placeholder="Search Task">
+
+<select id="filterTask">
+
+<option value="all">
+
+All Tasks
+
+</option>
+
+<option value="completed">
+
+Completed
+
+</option>
+
+<option value="pending">
+
+Pending
+
+</option>
+
+</select>
+
+</div>
+
+</div>
+<!-- =========================
+        TASK SUMMARY
+========================= -->
+
+<div class="todo-summary">
+
+    <div class="summary-card">
+
+        <h3>Total Tasks</h3>
+
+        <span id="totalTasks">0</span>
+
+    </div>
+
+    <div class="summary-card">
+
+        <h3>Completed</h3>
+
+        <span id="completedTasks">0</span>
+
+    </div>
+
+    <div class="summary-card">
+
+        <h3>Pending</h3>
+
+        <span id="pendingTasks">0</span>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+        TASK LIST
+========================= -->
+
+<div class="task-container">
+
+    <ul id="taskList">
+
+        <!-- Tasks will appear here -->
+
+    </ul>
+
+</div>
+
+
+<!-- =========================
+        ACTION BUTTONS
+========================= -->
+
+<div class="todo-actions">
+
+    <button id="clearCompleted" class="btn">
+
+        <i class="fa-solid fa-trash"></i>
+
+        Clear Completed
+
+    </button>
+
+    <button id="deleteAll" class="btn secondary">
+
+        <i class="fa-solid fa-trash-can"></i>
+
+        Delete All
+
+    </button>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- =========================
+        FOOTER
+========================= -->
+
+<footer>
+
+<div class="footer-content">
+
+<div class="footer-logo">
+
+<h2>TechNova Solution</h2>
+
+<p>
+
+Stay productive every day using our professional
+Task Management Dashboard.
+
+</p>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-links">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="weather.html">Weather</a></li>
+
+<li><a href="todo.html">Todo</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-contact">
+
+<h3>Contact</h3>
+
+<p>
+
+<i class="fa-solid fa-envelope"></i>
+
+support@technova.com
+
+</p>
+
+<p>
+
+<i class="fa-solid fa-phone"></i>
+
++91 XXXXX XXXXX
+
+</p>
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+
+India
+
+</p>
+
+</div>
+
+</div>
+
+<p class="copyright">
+
+© 2026 TechNova Solution | Developed by Harshit Singh
+
+</p>
+
+</footer>
+
+
+<!-- Back To Top -->
+
+<button id="topBtn">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+<script src="js/todo.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

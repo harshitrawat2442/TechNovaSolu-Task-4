@@ -1,0 +1,517 @@
+/*=========================================
+        RESPONSIVE DESIGN
+=========================================*/
+
+/* ---------- Large Laptop ---------- */
+
+@media (max-width:1200px){
+
+.container,
+.navbar,
+.hero-content,
+.footer-content{
+
+    width:95%;
+
+}
+
+.hero-text h1{
+
+    font-size:48px;
+
+}
+
+.hero-icon{
+
+    font-size:180px;
+
+}
+
+.features{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+/* ---------- Laptop ---------- */
+
+@media (max-width:992px){
+
+header{
+
+    padding:15px 0;
+
+}
+
+.navbar{
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.logo span{
+
+    font-size:24px;
+
+}
+
+.nav-links{
+
+    gap:20px;
+
+}
+
+.hero{
+
+    padding:120px 6% 70px;
+
+}
+
+.hero-content{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+.hero-text{
+
+    order:2;
+
+}
+
+.hero-image{
+
+    order:1;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.hero-text p{
+
+    margin:auto;
+
+    margin-bottom:30px;
+
+}
+
+.hero-icon{
+
+    font-size:170px;
+
+}
+
+.features{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.stats{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.footer-content{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+/* ---------- Tablet ---------- */
+
+@media (max-width:768px){
+
+.navbar{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.nav-links{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.hero{
+
+    padding:110px 20px 70px;
+
+}
+
+.hero-text h1{
+
+    font-size:38px;
+
+}
+
+.hero-text p{
+
+    font-size:16px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.btn{
+
+    width:220px;
+
+    justify-content:center;
+
+}
+
+.hero-icon{
+
+    font-size:140px;
+
+}
+
+.features{
+
+    grid-template-columns:1fr;
+
+}
+
+.card{
+
+    padding:30px;
+
+}
+
+.about{
+
+    padding:70px 20px;
+
+}
+
+.about h2{
+
+    font-size:34px;
+
+}
+
+.stats{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+.stat-box{
+
+    padding:25px;
+
+}
+
+.cta{
+
+    padding:70px 20px;
+
+}
+
+.cta h2{
+
+    font-size:34px;
+
+}
+
+.weather-container{
+
+    width:95%;
+
+}
+
+.search-box{
+
+    flex-direction:column;
+
+}
+
+.search-box input,
+
+.search-box button{
+
+    width:100%;
+
+}
+
+.todo-container{
+
+    width:95%;
+
+}
+
+.footer-content{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+.social-icons{
+
+    justify-content:center;
+
+}
+
+}
+
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:576px){
+
+.logo span{
+
+    font-size:20px;
+
+}
+
+.hero-text h1{
+
+    font-size:30px;
+
+}
+
+.hero-text p{
+
+    font-size:15px;
+
+}
+
+.hero-icon{
+
+    font-size:110px;
+
+}
+
+.badge{
+
+    font-size:12px;
+
+    padding:7px 14px;
+
+}
+
+.btn{
+
+    width:100%;
+
+}
+
+.features{
+
+    padding:60px 20px;
+
+}
+
+.card h2{
+
+    font-size:22px;
+
+}
+
+.card p{
+
+    font-size:15px;
+
+}
+
+.about h2{
+
+    font-size:28px;
+
+}
+
+.about p{
+
+    font-size:15px;
+
+}
+
+.stats{
+
+    grid-template-columns:1fr;
+
+}
+
+.stat-box h2{
+
+    font-size:36px;
+
+}
+
+.cta h2{
+
+    font-size:28px;
+
+}
+
+.cta p{
+
+    font-size:15px;
+
+}
+
+.footer-logo h2{
+
+    font-size:24px;
+
+}
+
+.footer-links h3,
+
+.footer-services h3,
+
+.footer-contact h3{
+
+    font-size:20px;
+
+}
+
+.copyright{
+
+    font-size:13px;
+
+}
+
+}
+
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width:400px){
+
+.hero{
+
+    padding-top:120px;
+
+}
+
+.hero-text h1{
+
+    font-size:26px;
+
+}
+
+.hero-icon{
+
+    font-size:90px;
+
+}
+
+.btn{
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+.card{
+
+    padding:25px 20px;
+
+}
+
+.stat-box{
+
+    padding:20px;
+
+}
+
+.cta{
+
+    padding:60px 15px;
+
+}
+
+.about,
+
+.features{
+
+    padding-left:15px;
+
+    padding-right:15px;
+
+}
+
+footer{
+
+    padding:50px 15px 20px;
+
+}
+
+}
+
+
+/*=========================================
+        SMOOTH IMAGE
+=========================================*/
+
+img{
+
+    max-width:100%;
+
+    height:auto;
+
+    display:block;
+
+}
+
+
+/*=========================================
+        SMOOTH SCROLL
+=========================================*/
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+/*=========================================
+        SELECTION
+=========================================*/
+
+::selection{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}

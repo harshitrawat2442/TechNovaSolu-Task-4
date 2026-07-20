@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather | TechNova Solution</title>
+
+<meta name="description"
+content="Live Weather Forecast Dashboard">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/header.css">
+
+<link rel="stylesheet" href="css/weather.css">
+
+<link rel="stylesheet" href="css/footer.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-cloud-sun"></i>
+
+<span>TechNova Solution</span>
+
+</div>
+
+<ul class="nav-links">
+
+<li>
+
+<a href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="about.html">
+
+About
+
+</a>
+
+</li>
+
+
+<li>
+
+<a href="services.html">
+
+Services
+
+</a>
+
+</li>
+
+<li>
+
+<a href="weather.html" class="active">
+
+Weather
+
+</a>
+
+</li>
+
+<li>
+
+<a href="todo.html">
+
+Todo
+
+</a>
+
+</li>
+<li>
+
+<a href="contact.html">
+
+Contact
+
+</a>
+
+</li>
+
+</ul>
+
+<button id="themeToggle">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="weather-container">
+
+<div class="weather-title">
+
+<h1>
+
+Live Weather Forecast
+
+</h1>
+
+<p>
+
+Search any city and get current weather information instantly.
+
+</p>
+
+</div>
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Enter City Name">
+
+<button id="searchBtn">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Search
+
+</button>
+
+</div>
+<div class="weather-card">
+
+<img
+id="weatherIcon"
+src="https://openweathermap.org/img/wn/01d@2x.png"
+alt="Weather Icon">
+
+<h2 id="cityName">
+
+New Delhi
+
+</h2>
+
+<h3 id="temperature">
+
+28°C
+
+</h3>
+
+<p id="weatherCondition">
+
+Clear Sky
+
+</p>
+<!-- Weather Details -->
+
+<div class="weather-details">
+
+    <div class="detail">
+
+        <i class="fa-solid fa-temperature-three-quarters"></i>
+
+        <h4>Feels Like</h4>
+
+        <span id="feelsLike">30°C</span>
+
+    </div>
+
+    <div class="detail">
+
+        <i class="fa-solid fa-droplet"></i>
+
+        <h4>Humidity</h4>
+
+        <span id="humidity">65%</span>
+
+    </div>
+
+    <div class="detail">
+
+        <i class="fa-solid fa-wind"></i>
+
+        <h4>Wind Speed</h4>
+
+        <span id="windSpeed">12 km/h</span>
+
+    </div>
+
+    <div class="detail">
+
+        <i class="fa-solid fa-eye"></i>
+
+        <h4>Visibility</h4>
+
+        <span id="visibility">10 km</span>
+
+    </div>
+
+    <div class="detail">
+
+        <i class="fa-solid fa-gauge-high"></i>
+
+        <h4>Pressure</h4>
+
+        <span id="pressure">1012 hPa</span>
+
+    </div>
+
+    <div class="detail">
+
+        <i class="fa-solid fa-cloud"></i>
+
+        <h4>Clouds</h4>
+
+        <span id="clouds">20%</span>
+
+    </div>
+
+</div>
+
+</div>
+<section class="weather-info">
+
+    <div class="card">
+
+        <i class="fa-solid fa-sun"></i>
+
+        <h3>Sunrise</h3>
+
+        <p id="sunrise">06:15 AM</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-moon"></i>
+
+        <h3>Sunset</h3>
+
+        <p id="sunset">06:45 PM</p>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        <h3>Country</h3>
+
+        <p id="country">India</p>
+
+    </div>
+
+</section>
+
+</main>
+<footer>
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+
+            <h2>TechNova Solution</h2>
+
+            <p>
+
+                Get accurate weather forecasts from anywhere in the world
+                with a fast, responsive and user-friendly dashboard.
+
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#"><i class="fab fa-github"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                <a href="#"><i class="fab fa-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="weather.html">Weather</a></li>
+
+                <li><a href="todo.html">Todo</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <p><i class="fa-solid fa-envelope"></i> support@technova.com</p>
+
+            <p><i class="fa-solid fa-phone"></i> +91 XXXXX XXXXX</p>
+
+        </div>
+
+    </div>
+
+    <p class="copyright">
+
+        © 2026 TechNova Solution | Developed by Harshit Singh
+
+    </p>
+
+</footer>
+
+<script src="js/weather.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

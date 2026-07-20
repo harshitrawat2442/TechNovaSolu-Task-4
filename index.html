@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TechNova Solution </title>
+
+<meta name="description"
+content="Professional Weather Dashboard and Todo Manager built using HTML, CSS and JavaScript.">
+
+<meta name="keywords"
+content="Weather App, Todo App, Dashboard, HTML, CSS, JavaScript">
+
+<meta name="author" content="Harshit Mayank">
+
+<meta property="og:title"
+content="TechNova Solution">
+
+<meta property="og:description"
+content="Professional Weather & Task Dashboard">
+
+<link rel="icon" href="favicon.ico">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/header.css">
+
+<link rel="stylesheet" href="css/home.css">
+
+<link rel="stylesheet" href="css/footer.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet" href="css/dark-theme.css">
+
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-cloud-sun"></i>
+
+<span>TechNova Solution</span>
+
+</div>
+
+<ul class="nav-links">
+
+<li>
+<a href="index.html" class="active">
+Home
+</a>
+</li>
+
+<li>
+<a href="about.html">
+About
+</a>
+</li>
+
+<li>
+<a href="services.html">
+Services
+</a>
+</li>
+
+<li>
+<a href="weather.html">
+Weather
+</a>
+</li>
+
+<li>
+<a href="todo.html">
+Todo
+</a>
+</li>
+
+<li>
+<a href="contact.html">
+Contact
+</a>
+</li>
+
+</ul>
+
+<button id="themeToggle" aria-label="Toggle Theme">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</nav>
+
+</header>
+
+<main>
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <!-- Left Content -->
+
+        <div class="hero-text">
+
+            <span class="badge">
+
+                Smart Dashboard
+
+            </span>
+
+            <h1>
+
+                Manage Weather <br>
+
+                & Daily Tasks
+
+                In One Place
+
+            </h1>
+
+            <p>
+
+                TechNova Solution helps you stay productive by combining
+                a live Weather Forecast and an intelligent Todo Manager
+                into one clean and responsive dashboard.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="weather.html" class="btn">
+
+                    <i class="fa-solid fa-cloud-sun"></i>
+
+                    Weather App
+
+                </a>
+
+                <a href="todo.html" class="btn secondary">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                    Todo Manager
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="hero-image">
+
+            <i class="fa-solid fa-cloud-sun-rain hero-icon"></i>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="stats">
+
+    <div class="stat-box">
+
+        <h2>10K+</h2>
+
+        <p>Weather Searches</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>5K+</h2>
+
+        <p>Tasks Managed</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>99%</h2>
+
+        <p>Availability</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>24/7</h2>
+
+        <p>Support</p>
+
+    </div>
+
+</section>
+<!-- =========================
+     FEATURES SECTION
+========================= -->
+
+<section class="features">
+
+    <div class="card">
+
+        <i class="fa-solid fa-cloud-sun-rain"></i>
+
+        <h2>Live Weather</h2>
+
+        <p>
+
+            Get real-time weather updates for any city including
+            temperature, humidity, wind speed and weather condition.
+
+        </p>
+
+        <a href="weather.html" class="card-btn">
+
+            Explore
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-list-check"></i>
+
+        <h2>Task Manager</h2>
+
+        <p>
+
+            Create, update, complete and delete daily tasks.
+            Your data is securely stored using Local Storage.
+
+        </p>
+
+        <a href="todo.html" class="card-btn">
+
+            Open
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-mobile-screen-button"></i>
+
+        <h2>Responsive Design</h2>
+
+        <p>
+
+            Fully responsive dashboard optimized for Desktop,
+            Tablet and Mobile devices.
+
+        </p>
+
+        <a href="#" class="card-btn">
+
+            Learn More
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</section>
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="about">
+
+<div class="section-title">
+
+<h2>
+
+Why Choose TechNova?
+
+</h2>
+
+<p>
+
+Simple • Fast • Responsive • Modern
+
+</p>
+
+</div>
+
+<p>
+
+TechNova Solution is a modern productivity dashboard designed
+to simplify your daily routine.
+
+Whether you want to check today's weather or manage your daily
+tasks, everything is available in one clean and professional
+interface.
+
+Built using HTML5, CSS3 and Vanilla JavaScript, the application
+focuses on speed, simplicity and responsive design.
+
+</p>
+
+</section>
+<section class="features">
+
+<div class="card">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h2>
+
+Secure
+
+</h2>
+
+<p>
+
+Your tasks remain safely stored inside your browser.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bolt"></i>
+
+<h2>
+
+Fast Performance
+
+</h2>
+
+<p>
+
+Optimized code provides faster loading and smooth experience.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-code"></i>
+
+<h2>
+
+Clean Code
+
+</h2>
+
+<p>
+
+Well-structured HTML, CSS and JavaScript for easy maintenance.
+
+</p>
+
+</div>
+
+</section>
+<!-- =========================
+     CALL TO ACTION
+========================= -->
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <h2>
+
+            Ready to Boost Your Productivity?
+
+        </h2>
+
+        <p>
+
+            Start using our Weather Dashboard and Todo Manager today.
+            Experience a fast, responsive and modern web application
+            designed to simplify your daily routine.
+
+        </p>
+
+        <a href="weather.html" class="btn">
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+            Get Started
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <!-- Company -->
+
+        <div class="footer-logo">
+
+            <h2>
+
+                TechNova Solution
+
+            </h2>
+
+            <p>
+
+                A modern productivity dashboard built with HTML,
+                CSS and JavaScript.
+
+                Check weather updates and manage daily tasks
+                from one responsive application.
+
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fab fa-linkedin"></i>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fab fa-twitter"></i>
+
+                </a>
+
+                <a href="#">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Quick Links -->
+
+        <div class="footer-links">
+
+            <h3>
+
+                Quick Links
+
+            </h3>
+
+            <ul>
+
+                <li>
+
+                    <a href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="weather.html">
+
+                        Weather
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="todo.html">
+
+                        Todo
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- Services -->
+
+        <div class="footer-services">
+
+            <h3>
+
+                Services
+
+            </h3>
+
+            <ul>
+
+                <li>
+
+                    <a href="#">
+
+                        Weather Forecast
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        Task Management
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#">
+
+                        Responsive Dashboard
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- Contact -->
+
+        <div class="footer-contact">
+
+            <h3>
+
+                Contact
+
+            </h3>
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                support@technovasolution.com
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                +91 XXXXX XXXXX
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                India
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Copyright -->
+
+    <div class="copyright">
+
+        <p>
+
+            © 2026 TechNova Solution. All Rights Reserved.
+
+        </p>
+
+        <p>
+
+            Developed by <strong>Harshit Singh </strong>
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     BACK TO TOP
+========================= -->
+
+<button id="topBtn" title="Go to Top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script src="js/script.js"></script>
+
+
+</main>
+
+</body>
+
+</html>

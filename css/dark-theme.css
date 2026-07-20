@@ -1,0 +1,655 @@
+/*=============================
+        DARK THEME
+==============================*/
+
+body.dark-mode{
+
+    background:#0f172a;
+
+    color:#f8fafc;
+
+    transition:.3s;
+
+}
+
+/* HEADER */
+
+body.dark-mode header,
+body.dark-mode nav,
+body.dark-mode .navbar{
+
+    background:#111827 !important;
+
+    box-shadow:0 4px 20px rgba(0,0,0,.35);
+
+}
+
+body.dark-mode .logo,
+body.dark-mode .logo span,
+body.dark-mode .nav-links a{
+
+    color:#fff !important;
+
+}
+
+body.dark-mode .nav-links a:hover,
+body.dark-mode .nav-links .active{
+
+    color:#38bdf8 !important;
+
+}
+
+/*=============================
+        SECTIONS
+==============================*/
+
+body.dark-mode section{
+
+    background:#0f172a !important;
+
+}
+
+body.dark-mode .hero,
+body.dark-mode .about-hero,
+body.dark-mode .services-hero,
+body.dark-mode .contact-hero{
+
+    background:linear-gradient(135deg,#020617,#0f172a,#1e293b);
+
+}
+
+/*=============================
+        CARDS
+==============================*/
+
+body.dark-mode .card,
+body.dark-mode .about-card,
+body.dark-mode .service-card,
+body.dark-mode .services-card,
+body.dark-mode .contact-card,
+body.dark-mode .team-card,
+body.dark-mode .testimonial-card,
+body.dark-mode .why-card,
+body.dark-mode .stat-card,
+body.dark-mode .feature-card,
+body.dark-mode .quick-card,
+body.dark-mode .contact-form-box,
+body.dark-mode .contact-info-box,
+body.dark-mode .faq-container details{
+
+    background:#1e293b !important;
+
+    color:#fff !important;
+
+    border:1px solid #334155;
+
+}
+
+/*=============================
+        TEXT
+==============================*/
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6{
+
+    color:#ffffff !important;
+
+}
+
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode span,
+body.dark-mode label{
+
+    color:#cbd5e1 !important;
+
+}
+
+/*=============================
+        INPUTS
+==============================*/
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select{
+
+    background:#0f172a !important;
+
+    color:#fff !important;
+
+    border:1px solid #334155 !important;
+
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder{
+
+    color:#94a3b8;
+
+}
+
+/*=============================
+        BUTTONS
+==============================*/
+
+body.dark-mode .btn{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+body.dark-mode .btn-outline{
+
+    border:2px solid #38bdf8;
+
+    color:#38bdf8;
+
+}
+
+/*=============================
+        FOOTER
+==============================*/
+
+body.dark-mode footer{
+
+    background:#020617 !important;
+
+}
+
+body.dark-mode .footer-bottom{
+
+    border-top:1px solid #334155;
+
+}
+
+/*=============================
+        FAQ
+==============================*/
+
+body.dark-mode summary{
+
+    color:#fff;
+
+}
+
+/*=============================
+        TABLE
+==============================*/
+
+body.dark-mode table{
+
+    background:#1e293b;
+
+}
+
+body.dark-mode th{
+
+    background:#0f172a;
+
+}
+
+body.dark-mode td{
+
+    border-color:#334155;
+
+}
+
+/*=============================
+        MAP
+==============================*/
+
+body.dark-mode iframe{
+
+    filter:grayscale(1) invert(.92);
+
+}
+
+/*=============================
+        SCROLLBAR
+==============================*/
+
+body.dark-mode::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+body.dark-mode::-webkit-scrollbar-track{
+
+    background:#0f172a;
+
+}
+
+body.dark-mode::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+}
+
+/*=============================
+        TOP BUTTON
+==============================*/
+
+body.dark-mode #topBtn{
+
+    background:#2563eb;
+
+}
+
+/*=============================
+        ICONS
+==============================*/
+
+body.dark-mode i{
+
+    color:inherit;
+
+}
+body.dark-mode .feature-card,
+body.dark-mode .service-card,
+body.dark-mode .about-card,
+body.dark-mode .contact-card,
+body.dark-mode .why-card,
+body.dark-mode .team-card,
+body.dark-mode .testimonial-card,
+body.dark-mode .quick-card{
+
+    background:#1e293b !important;
+
+    color:#ffffff !important;
+
+    border:1px solid #334155 !important;
+
+}
+/*=========================================
+        SERVICES PAGE DARK MODE
+=========================================*/
+
+body.dark-mode .services-section,
+body.dark-mode .technology-section,
+body.dark-mode .pricing-section,
+body.dark-mode .why-services,
+body.dark-mode .faq-section,
+body.dark-mode .process-section{
+
+    background:#0f172a !important;
+
+}
+
+/* Cards */
+
+body.dark-mode .service-card,
+body.dark-mode .process-card,
+body.dark-mode .tech-card,
+body.dark-mode .pricing-card,
+body.dark-mode .why-card,
+body.dark-mode .faq-container details{
+
+    background:#1e293b !important;
+
+    border:1px solid #334155 !important;
+
+    box-shadow:none;
+
+}
+
+/* Popular pricing card ko waise hi rehne do */
+
+body.dark-mode .pricing-card.popular{
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8) !important;
+
+}
+
+/* Headings */
+
+body.dark-mode .section-title h2,
+body.dark-mode .service-card h3,
+body.dark-mode .process-card h3,
+body.dark-mode .tech-card h3,
+body.dark-mode .why-card h3,
+body.dark-mode .pricing-card h3,
+body.dark-mode .pricing-card h1,
+body.dark-mode .faq-container summary{
+
+    color:#ffffff !important;
+
+}
+
+/* Paragraphs */
+
+body.dark-mode .section-title p,
+body.dark-mode .service-card p,
+body.dark-mode .process-card p,
+body.dark-mode .why-card p,
+body.dark-mode .pricing-card p,
+body.dark-mode .faq-container p{
+
+    color:#cbd5e1 !important;
+
+}
+
+/* List */
+
+body.dark-mode .service-card ul li,
+body.dark-mode .pricing-card ul li{
+
+    color:#e2e8f0 !important;
+
+}
+
+/* Icons */
+
+body.dark-mode .service-icon{
+
+    background:#0f172a !important;
+
+}
+
+body.dark-mode .service-icon i,
+body.dark-mode .process-card i,
+body.dark-mode .tech-card i,
+body.dark-mode .why-card i{
+
+    color:#3b82f6 !important;
+
+}
+
+/* Section Badge */
+
+body.dark-mode .section-badge{
+
+    background:#1e3a8a !important;
+
+    color:#93c5fd !important;
+
+}
+
+/* Hero Stats */
+
+body.dark-mode .hero-stats div{
+
+    background:#1e293b !important;
+
+}
+
+/* FAQ */
+
+body.dark-mode .faq-container summary{
+
+    background:#1e293b;
+
+}
+
+body.dark-mode .faq-container details{
+
+    background:#1e293b;
+
+}
+/*=========================================
+        ABOUT PAGE DARK MODE
+=========================================*/
+
+body.dark-mode .about-company,
+body.dark-mode .mission-section,
+body.dark-mode .highlights-section,
+body.dark-mode .why-choose,
+body.dark-mode .journey-section,
+body.dark-mode .technology-section,
+body.dark-mode .developer-section,
+body.dark-mode .skills-section,
+body.dark-mode .testimonial-section,
+body.dark-mode .faq-section{
+
+    background:#0f172a !important;
+
+}
+
+/* Cards */
+
+body.dark-mode .mission-card,
+body.dark-mode .highlight-card,
+body.dark-mode .choose-card,
+body.dark-mode .tech-card,
+body.dark-mode .timeline-content,
+body.dark-mode .testimonial-card,
+body.dark-mode .faq-container details,
+body.dark-mode .developer-info div{
+
+    background:#1e293b !important;
+
+    border:1px solid #334155 !important;
+
+    box-shadow:none !important;
+
+}
+
+/* Floating Cards */
+
+body.dark-mode .floating-card{
+
+    background:#1e293b !important;
+
+    color:#ffffff !important;
+
+}
+
+/* About Features */
+
+body.dark-mode .about-features div{
+
+    background:#1e293b !important;
+
+    color:#ffffff !important;
+
+}
+
+body.dark-mode .about-features i{
+
+    color:#60a5fa !important;
+
+}
+
+/* Headings */
+
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode .skill-title,
+body.dark-mode .timeline-content h3,
+body.dark-mode .user h4,
+body.dark-mode .faq-container summary{
+
+    color:#ffffff !important;
+
+}
+
+/* Paragraph */
+
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode .about-content p,
+body.dark-mode .mission-card p,
+body.dark-mode .highlight-card p,
+body.dark-mode .choose-card p,
+body.dark-mode .tech-card p,
+body.dark-mode .developer-content p,
+body.dark-mode .developer-info span,
+body.dark-mode .testimonial-card p,
+body.dark-mode .timeline-content p,
+body.dark-mode .faq-container p{
+
+    color:#cbd5e1 !important;
+
+}
+
+/* Icons */
+
+body.dark-mode .mission-icon,
+body.dark-mode .choose-card i,
+body.dark-mode .highlight-card i{
+
+    background:#0f172a !important;
+
+    color:#3b82f6 !important;
+
+}
+
+body.dark-mode .tech-card i{
+
+    color:#60a5fa !important;
+
+}
+
+/* Progress */
+
+body.dark-mode .progress{
+
+    background:#334155 !important;
+
+}
+
+/* FAQ */
+
+body.dark-mode .faq-container summary{
+
+    background:#1e293b !important;
+
+}
+/*=========================================
+        WEATHER PAGE DARK MODE
+=========================================*/
+
+body.dark-mode{
+
+    background:#0f172a !important;
+
+}
+
+/* Main */
+
+body.dark-mode .weather-container{
+
+    background:transparent !important;
+
+}
+
+/* Heading */
+
+body.dark-mode .weather-title h1{
+
+    color:#ffffff !important;
+
+}
+
+body.dark-mode .weather-title p{
+
+    color:#cbd5e1 !important;
+
+}
+
+/* Search */
+
+body.dark-mode .search-box input{
+
+    background:#1e293b !important;
+
+    color:#ffffff !important;
+
+    border:2px solid #3b82f6 !important;
+
+}
+
+body.dark-mode .search-box input::placeholder{
+
+    color:#94a3b8 !important;
+
+}
+
+body.dark-mode .search-box button{
+
+    background:#2563eb !important;
+
+    color:#ffffff !important;
+
+}
+
+/* Weather Card */
+
+body.dark-mode .weather-card{
+
+    background:#1e293b !important;
+
+    border:1px solid #334155 !important;
+
+    box-shadow:none !important;
+
+}
+
+body.dark-mode .weather-card h2{
+
+    color:#ffffff !important;
+
+}
+
+body.dark-mode .weather-card h3{
+
+    color:#60a5fa !important;
+
+}
+
+body.dark-mode .weather-card p{
+
+    color:#cbd5e1 !important;
+
+}
+
+/* Details */
+
+body.dark-mode .detail{
+
+    background:#0f172a !important;
+
+    border:1px solid #334155 !important;
+
+}
+
+body.dark-mode .detail h4{
+
+    color:#ffffff !important;
+
+}
+
+body.dark-mode .detail span{
+
+    color:#cbd5e1 !important;
+
+}
+
+body.dark-mode .detail i{
+
+    color:#60a5fa !important;
+
+}
+
+/* Loading */
+
+body.dark-mode .loading{
+
+    color:#60a5fa !important;
+
+}
+
+/* Error */
+
+body.dark-mode .error{
+
+    color:#f87171 !important;
+
+}
