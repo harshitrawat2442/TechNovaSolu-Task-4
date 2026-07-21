@@ -6,120 +6,119 @@
 // Theme Toggle
 // ============================
 
-document.addEventListener("DOMContentLoaded", () => {
+const themeToggle = document.getElementById("themeToggle");
 
-    const body = document.body;
+const body = document.body;
 
-    const themeToggle = document.getElementById("themeToggle");
+const savedTheme = localStorage.getItem("theme");
 
-    // Load Saved Theme
-    const savedTheme = localStorage.getItem("theme");
+if (savedTheme === "dark") {
 
-    if (savedTheme === "dark") {
+    body.classList.add("dark-mode");
 
-        body.classList.add("dark-mode");
-
-    }
-
-    // Change Icon
     if (themeToggle) {
 
-        themeToggle.innerHTML = body.classList.contains("dark-mode")
-            ? '<i class="fa-solid fa-sun"></i>'
-            : '<i class="fa-solid fa-moon"></i>';
-
-        themeToggle.addEventListener("click", () => {
-
-            body.classList.toggle("dark-mode");
-
-            if (body.classList.contains("dark-mode")) {
-
-                localStorage.setItem("theme", "dark");
-
-                themeToggle.innerHTML =
-                    '<i class="fa-solid fa-sun"></i>';
-
-            } else {
-
-                localStorage.setItem("theme", "light");
-
-                themeToggle.innerHTML =
-                    '<i class="fa-solid fa-moon"></i>';
-
-            }
-
-        });
+        themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
 
     }
 
-    // ============================
-    // Sticky Header
-    // ============================
+}
 
-    const header = document.querySelector("header");
+if (themeToggle) {
 
-    window.addEventListener("scroll", () => {
+    themeToggle.addEventListener("click", () => {
 
-        if (!header) return;
+        body.classList.toggle("dark-mode");
 
-        if (window.scrollY > 20) {
+        if (body.classList.contains("dark-mode")) {
 
-            header.classList.add("scrolled");
+            localStorage.setItem("theme", "dark");
+
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
 
         } else {
 
-            header.classList.remove("scrolled");
+            localStorage.setItem("theme", "light");
+
+            themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
 
         }
 
     });
 
-    // ============================
-    // Back To Top
-    // ============================
+}
 
-    const topBtn = document.getElementById("topBtn");
+// ============================
+// Sticky Header Shadow
+// ============================
 
-    window.addEventListener("scroll", () => {
+const header = document.querySelector("header");
 
-        if (!topBtn) return;
+window.addEventListener("scroll", () => {
 
-        topBtn.style.display =
-            window.scrollY > 400 ? "flex" : "none";
+    if (window.scrollY > 20) {
 
-    });
+        header.classList.add("scrolled");
 
-    if (topBtn) {
+    } else {
 
-        topBtn.addEventListener("click", () => {
-
-            window.scrollTo({
-
-                top: 0,
-
-                behavior: "smooth"
-
-            });
-
-        });
+        header.classList.remove("scrolled");
 
     }
 
-    // ============================
-    // Smooth Scroll
-    // ============================
+});
 
-    document.querySelectorAll('a[href^="#"]').forEach(link => {
+// ============================
+// Back To Top Button
+// ============================
 
-        link.addEventListener("click", function (e) {
+const topBtn = document.getElementById("topBtn");
 
-            const target = document.querySelector(
-                this.getAttribute("href")
-            );
+window.addEventListener("scroll", () => {
 
-            if (!target) return;
+    if (!topBtn) return;
 
-            e.preventDefault();
+    if (window.scrollY > 400) {
+
+        topBtn.style.display = "flex";
+
+    } else {
+
+        topBtn.style.display = "none";
+
+    }
+
+});
+
+if (topBtn) {
+
+    topBtn.addEventListener("click", () => {
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: "smooth"
+
+        });
+
+    });
+
+}
+
+// ============================
+// Smooth Navigation
+// ============================
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+    link.addEventListener("click", function(e) {
+
+        e.preventDefault();
+
+        const target = document.querySelector(this.getAttribute("href"));
+
+        if (target) {
 
             target.scrollIntoView({
 
@@ -127,86 +126,76 @@ document.addEventListener("DOMContentLoaded", () => {
 
             });
 
-        });
-
-    });
-
-    // ============================
-    // Active Navbar
-    // ============================
-
-    const currentPage =
-        window.location.pathname.split("/").pop();
-
-    document.querySelectorAll(".nav-links a").forEach(link => {
-
-        if (link.getAttribute("href") === currentPage) {
-
-            link.classList.add("active");
-
         }
 
     });
 
-    // ============================
-    // Scroll Animation
-    // ============================
+});
 
-    const observer = new IntersectionObserver(
+// ============================
+// Active Navigation
+// ============================
 
-        entries => {
+const currentPage = window.location.pathname.split("/").pop();
 
-            entries.forEach(entry => {
+document.querySelectorAll(".nav-links a").forEach(link => {
 
-                if (entry.isIntersecting) {
+    link.classList.remove("active");
 
-                    entry.target.style.opacity = "1";
+    if (link.getAttribute("href") === currentPage) {
 
-                    entry.target.style.transform =
-                        "translateY(0)";
-
-                }
-
-            });
-
-        },
-
-        {
-
-            threshold: .15
-
-        }
-
-    );
-
-    document.querySelectorAll(
-
-        ".card,.about-card,.service-card,.contact-card,.team-card,.testimonial-card,.stat-card,.why-card"
-
-    ).forEach(item => {
-
-        item.style.opacity = "0";
-
-        item.style.transform = "translateY(40px)";
-
-        item.style.transition = ".6s";
-
-        observer.observe(item);
-
-    });
-
-    // ============================
-    // Footer Year
-    // ============================
-
-    const year = document.getElementById("year");
-
-    if (year) {
-
-        year.textContent = new Date().getFullYear();
+        link.classList.add("active");
 
     }
 
-    console.log("TechNova Solution Loaded 🚀");
+});
+
+// ============================
+// Fade Animation on Scroll
+// ============================
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.style.opacity = "1";
+
+            entry.target.style.transform = "translateY(0)";
+
+        }
+
+    });
+
+}, {
+
+    threshold: 0.15
 
 });
+
+document.querySelectorAll(".card, .stat-box, .summary-card").forEach(item => {
+
+    item.style.opacity = "0";
+
+    item.style.transform = "translateY(40px)";
+
+    item.style.transition = "all 0.6s ease";
+
+    observer.observe(item);
+
+});
+
+// ============================
+// Current Year (Optional)
+// ============================
+
+const year = document.getElementById("year");
+
+if (year) {
+
+    year.textContent = new Date().getFullYear();
+
+}
+
+console.log("TechNova Solution Loaded Successfully 🚀");
